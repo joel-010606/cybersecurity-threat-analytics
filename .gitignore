@@ -1,0 +1,17 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+logs/
+data/powerbi/*.csv
+__pycache__/
+.pytest_cache/
+.venv/
+*.pbix.bak
+
+# Personal captures / exported logs (may contain real IPs and usernames)
+capture.csv
+win_auth.csv
+auth.log
+conn.log
+data/capture*.csv
